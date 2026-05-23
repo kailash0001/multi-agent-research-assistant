@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+/backend/venv/
+/backend/.venv/
+/backend/env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Databases
+*.db
+/backend/research.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+/backend/.env
+/frontend/.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
